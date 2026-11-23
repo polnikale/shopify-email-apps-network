@@ -6,7 +6,7 @@ const site = siteFromHost(Astro.request.headers.get('host'));
 const path = '';
 const title = pageTitle(site, path);
 const desc = description(site, path);
-const recommended = APPS.filter(a => a.channels.includes(site.channel) || a.channels.includes('marketing')).slice(0,10);
+const recommended = APPS.filter(a => a.channels.includes(site.channel)).slice(0,10);
 
 const faqs = [
   {

@@ -1,6 +1,2 @@
-export default {
-  plugins: {
-    tailwindcss: {},
-    autoprefixer: {},
-  },
-};
+// @astrojs/tailwind supplies Tailwind and Autoprefixer in its PostCSS pipeline.
+export default { plugins: {} };

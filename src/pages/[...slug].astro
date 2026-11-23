@@ -7,7 +7,7 @@ const path = Array.isArray(slug) ? slug.join('/') : slug;
 const parts = path.split('/').filter(Boolean);
 const title = pageTitle(site, path);
 const desc = description(site, path);
-function channelApps(){ return APPS.filter(a => a.channels.includes(site.channel) || a.channels.includes('marketing')); }
+function channelApps(){ return APPS.filter(a => a.channels.includes(site.channel)); }
 let valid = allPaths().includes(path);
 if (!valid) return Astro.redirect('/');
 const pairs = appPairs();
