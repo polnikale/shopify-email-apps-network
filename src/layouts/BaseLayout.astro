@@ -29,8 +29,9 @@ const canonical = new URL(path.replace(/\.html$/,''), `https://www.${site.domain
     <script type="application/ld+json" set:html={JSON.stringify({'@context':'https://schema.org','@type':'WebSite',name:site.name,url:`https://www.${site.domain}`,description})} />
   </head>
   <body class="min-h-screen flex flex-col bg-[#f7faf5] text-slate-900">
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded focus:bg-white focus:p-3">Skip to content</a>
     <Header site={site} />
-    <main class="flex-grow"><slot /></main>
+    <main id="main-content" tabindex="-1" class="flex-grow"><slot /></main>
     <Footer site={site} />
   </body>
 </html>
